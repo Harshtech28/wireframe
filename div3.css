@@ -1,0 +1,109 @@
+.a{
+    border: 2px solid black;
+    height: 50px;
+    width: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+    background-color: rgba(128, 128, 128, 0.589);
+}
+
+ .row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.main{
+    width: 800px;
+        display: flex;
+        flex-direction: column;
+    justify-content: space-around;
+    height: 900px;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    text-transform: capitalize;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+
+}
+
+.f{
+    border: 2px solid black;
+    height: 220px;
+    width: 716px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(128, 128, 128, 0.589);
+}
+
+.row2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.g, .h, .i{
+    border: 2px solid black;
+    height: 150px;
+    width: 182px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(128, 128, 128, 0.589);
+
+}
+
+.row3{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    text-align: center;
+    align-items: center;
+}
+
+.j{
+    border: 2px solid black;
+    height: 150px;
+    width: 236px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(128, 128, 128, 0.589); 
+}
+
+.h2{
+    display: flex;
+    
+}
+
+.k{
+    width: 400px;
+}
+
+.row4{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.l{
+    border: 2px solid black;
+    height: 150px;
+    width: 716px;
+    background-color: rgba(128, 128, 128, 0.589);
+}
+
+.row5{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
